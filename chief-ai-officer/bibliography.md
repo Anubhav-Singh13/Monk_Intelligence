@@ -94,7 +94,7 @@ A voluntary framework built on four functions: Govern, Map, Measure and Manage. 
 
 Regulation (EU) 2024/1689. [Official text on EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
 
-Sets obligations largely by risk and use. It was amended in 2026 by the "Digital Omnibus on AI", which postponed high-risk deadlines, so the original text's dates can mislead. The dates will be rechecked when Day 33 is written. This course isn't legal advice. **Most used:** Day 33.
+Sets obligations largely by risk and use. It was amended by [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj), the "Digital Omnibus on AI", in force since 27 July 2026. That moved the listed high-risk uses to 2 December 2027 and high-risk products to 2 August 2028, so the original text's dates can mislead. Dates were checked in December 2026 against published summaries; confirm them in the law itself. This course isn't legal advice. **Most used:** Day 33.
 
 ## Video lectures
 
@@ -111,6 +111,84 @@ Eric Migicovsky. Y Combinator Startup School, 25 July 2019. Search the title on 
 A short talk on asking about specific past events instead of hypotheticals. Made for founders, but it carries over well. **Most used:** Day 13.
 
 ## Optional deeper dives
+
+### Grove, *High Output Management*
+
+Andrew S. Grove. *High Output Management*. First published 1983; later Vintage edition.
+
+Management explained by an engineer who became Intel's chief executive. Its ideas of leverage, and of matching your style to a person's experience of the task, support two days here. **Most used:** Days 41 and 42.
+
+### Fournier, *The Manager's Path*
+
+Camille Fournier. *The Manager's Path: A Guide for Tech Leaders Navigating Growth and Change*. O'Reilly, 2017.
+
+Follows a technical career from mentor to senior executive, one stage per chapter. **Most used:** Days 42 and 44.
+
+### Sackett et al. (2022)
+
+Paul R. Sackett, Charlene Zhang, Christopher M. Berry and Filip Lievens. "Revisiting meta-analytic estimates of validity in personnel selection: Addressing systematic overcorrection for restriction of range." *Journal of Applied Psychology*, 107(11), 2040–2068. [doi:10.1037/apl0000994](https://doi.org/10.1037/apl0000994)
+
+Re-examines how well hiring methods predict performance. Structured interviews come out best. **Most used:** Day 42.
+
+### Willison, "The lethal trifecta for AI agents" (2025)
+
+Simon Willison. [Online](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/), 16 June 2025.
+
+A developer's plain explanation of when AI systems can be tricked into leaking data. A blog post and not a formal study, and unusually useful. **Most used:** Day 37.
+
+### Google, *Site Reliability Engineering*
+
+Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability Engineering: How Google Runs Production Systems*. O'Reilly, 2016. [Free online](https://sre.google/sre-book/table-of-contents/)
+
+Chapters 14 and 15 cover managing incidents and learning from them without blame. Written for software, and easy to translate. **Most used:** Day 38.
+
+### Rogers & Blenko (2006)
+
+Paul Rogers and Marcia Blenko. "Who Has the D? How Clear Decision Roles Enhance Organizational Performance." *Harvard Business Review*, 84(1), January 2006.
+
+The case for giving each decision one clear owner. **Most used:** Day 40.
+
+### Obermeyer et al. (2019)
+
+Ziad Obermeyer, Brian Powers, Christine Vogeli and Sendhil Mullainathan. "Dissecting racial bias in an algorithm used to manage the health of populations." *Science*, 366(6464), 447–453. [doi:10.1126/science.aax2342](https://doi.org/10.1126/science.aax2342)
+
+Shows how predicting an easy stand-in (cost) for the real target (need) produced unfair results. **Most used:** Day 35.
+
+### Kleinberg, Mullainathan & Raghavan (2016), and Chouldechova (2017)
+
+"Inherent Trade-Offs in the Fair Determination of Risk Scores." [arXiv:1609.05807](https://arxiv.org/abs/1609.05807). And Alexandra Chouldechova, "Fair prediction with disparate impact." [arXiv:1703.00056](https://arxiv.org/abs/1703.00056)
+
+Two independent demonstrations that common definitions of fairness can't usually all be met at once. Technical, with readable introductions. **Most used:** Day 35.
+
+### Sen, *The Idea of Justice*
+
+Amartya Sen. *The Idea of Justice*. Allen Lane, 2009.
+
+The source of Day 35's story of three children and a flute. **Most used:** Day 35.
+
+### Bryar & Carr, *Working Backwards*
+
+Colin Bryar and Bill Carr. *Working Backwards: Insights, Stories, and Secrets from Inside Amazon*. St. Martin's Press, 2021.
+
+Added for Day 30. Two former Amazon executives describe how the company works, including written narratives in place of slides. An insider's view, so allow for loyalty. **Most used:** Day 30.
+
+### Hagiu & Wright (2020)
+
+Andrei Hagiu and Julian Wright. "When Data Creates Competitive Advantage… and When It Doesn't." *Harvard Business Review*, January–February 2020.
+
+Sets out the conditions under which customer data protects a business. **Most used:** Day 27.
+
+### David (1990)
+
+Paul A. David. "The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox." *American Economic Review*, 80(2), 355–361, 1990.
+
+The economic historian's account of why electricity took decades to raise productivity. **Most used:** Day 26, and useful again on Day 39.
+
+### McGrath & MacMillan (1995)
+
+Rita Gunther McGrath and Ian C. MacMillan. "Discovery-Driven Planning." *Harvard Business Review*, July–August 1995.
+
+On planning a venture when you have more assumptions than facts. **Most used:** Day 29.
 
 ### Dietvorst, Simmons & Massey (2018)
 

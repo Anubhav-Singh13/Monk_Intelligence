@@ -251,4 +251,4 @@ Day 4 taught you that direction means choosing what not to do. Today you learned
 ## Navigation
 
 ← **Previous:** [Day 24 — From Pilot to Renewal](../../04-product-and-pricing/days/day-24-from-pilot-to-renewal.md)  
-→ **Next:** Day 26 — Swapping the Motor or Redesigning the Factory (not written yet) · [Course overview](../../../README.md)
+→ **Next:** [Day 26 — Swapping the Motor or Redesigning the Factory](./day-26-motor-or-factory.md)

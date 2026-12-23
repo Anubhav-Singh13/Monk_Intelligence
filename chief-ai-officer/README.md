@@ -63,28 +63,28 @@ Days are linked as they are written. Callbacks and prerequisites are in [learnin
 | 24 | [From Pilot to Renewal](modules/04-product-and-pricing/days/day-24-from-pilot-to-renewal.md) | A pilot is a test of whether the customer will buy and stay | Ramanujam & Tacke |
 | | **[Module 5: Strategy](modules/05-strategy/overview.md)** | | |
 | 25 | [Diagnosis Before Ambition](modules/05-strategy/days/day-25-diagnosis-before-ambition.md) | Good strategy links a diagnosis, guiding policy and coherent actions | Rumelt |
-| 26 | Swapping the Motor or Redesigning the Factory | Larger gains often need the surrounding system to change | Agrawal, Gans & Goldfarb |
-| 27 | Is Your Data Really a Moat? | Data is an advantage only if it's usable, hard to copy and improves results | Agrawal, Gans & Goldfarb |
-| 28 | Build, Buy or Partner | Own what sets you apart and rent what doesn't | Agrawal, Gans & Goldfarb |
-| 29 | A Portfolio With Exits | Set each bet's kill criteria before funding it | Rumelt |
-| 30 | The One-Page Decision | A decision memo makes the choice, evidence, risk and request clear | Rumelt |
-| 31 | Drill II: Evidence to Decision | Repeated conversion from messy evidence to a costed recommendation | Drill |
-| 32 | Rest & Synthesize II | Rebuild the strategy and its financial logic from memory | Review |
-| | **Module 6: Governance** | | |
-| 33 | Risk Lives in the Use Case | Obligations depend on how AI is used, not just which model is used | EU AI Act |
-| 34 | Governance as a Control Loop | Governing AI is ongoing, not a one-off approval | NIST |
-| 35 | Fair to Whom, Explained to Whom? | Fairness and explanation need a defined audience and decision | NIST |
-| 36 | How Much Rope for the Agent? | Autonomy should reflect consequence, reversibility and oversight | Parasuraman et al. |
-| 37 | Trusting What You Don't Control | Vendors and outside content carry risk into your product | Greshake et al. |
-| 38 | When It Goes Wrong at 4pm on Friday | Accountability must be assigned before an incident | NIST |
-| | **Module 7: Leading change** | | |
-| 39 | Why It Gets Worse Before Anyone Uses It | Gains lag because adoption needs hidden investment | Brynjolfsson et al. |
-| 40 | Who Gets to Decide? | An operating model is mainly a set of decision rights | NIST |
-| 41 | From Doing to Multiplying | Scale comes from allocating budget and people, not personal effort | Berman & Knight |
-| 42 | Leading Leaders | Managing managers means setting context and standards, not solving their problems | Cagan |
-| 43 | The CFO Says No | An objection usually points to an unresolved risk or trade-off | Berman & Knight |
-| 44 | Asking for the Mandate | Authority grows when you trade a clear result for clear decision rights | Rumelt |
-| 45 | Capstone: Set the Direction | A direction is real when leadership can fund it, challenge it and measure it | All |
+| 26 | [Swapping the Motor or Redesigning the Factory](modules/05-strategy/days/day-26-motor-or-factory.md) | Larger gains often need the surrounding system to change | Agrawal, Gans & Goldfarb |
+| 27 | [Is Your Data Really a Moat?](modules/05-strategy/days/day-27-is-your-data-a-moat.md) | Data is an advantage only if it's usable, hard to copy and improves results | Agrawal, Gans & Goldfarb |
+| 28 | [Build, Buy or Partner](modules/05-strategy/days/day-28-build-buy-or-partner.md) | Own what sets you apart and rent what doesn't | Agrawal, Gans & Goldfarb |
+| 29 | [A Portfolio With Exits](modules/05-strategy/days/day-29-portfolio-with-exits.md) | Set each bet's kill criteria before funding it | Rumelt |
+| 30 | [The One-Page Decision](modules/05-strategy/days/day-30-one-page-decision.md) | A decision memo makes the choice, evidence, risk and request clear | Bryar & Carr |
+| 31 | [Drill II: Evidence to Decision](modules/05-strategy/days/day-31-drill-evidence-to-decision.md) | Repeated conversion from messy evidence to a costed recommendation | Drill |
+| 32 | [Rest & Synthesize II](modules/05-strategy/days/day-32-rest-and-synthesize-2.md) | Rebuild the strategy and its financial logic from memory | Review |
+| | **[Module 6: Governance](modules/06-governance/overview.md)** | | |
+| 33 | [Risk Lives in the Use Case](modules/06-governance/days/day-33-risk-lives-in-the-use-case.md) | Obligations depend on how AI is used, not just which model is used | EU AI Act |
+| 34 | [Governance as a Control Loop](modules/06-governance/days/day-34-governance-as-a-control-loop.md) | Governing AI is ongoing, not a one-off approval | NIST |
+| 35 | [Fair to Whom, Explained to Whom?](modules/06-governance/days/day-35-fair-to-whom.md) | Fairness and explanation need a defined audience and decision | NIST |
+| 36 | [How Much Rope for the Agent?](modules/06-governance/days/day-36-how-much-rope.md) | Autonomy should reflect consequence, reversibility and oversight | Parasuraman et al. |
+| 37 | [Trusting What You Don't Control](modules/06-governance/days/day-37-trusting-what-you-dont-control.md) | Vendors and outside content carry risk into your product | Greshake et al. |
+| 38 | [When It Goes Wrong at 4pm on Friday](modules/06-governance/days/day-38-when-it-goes-wrong.md) | Accountability must be assigned before an incident | NIST |
+| | **[Module 7: Leading change](modules/07-leading-change/overview.md)** | | |
+| 39 | [Why It Gets Worse Before Anyone Uses It](modules/07-leading-change/days/day-39-worse-before-better.md) | Gains lag because adoption needs hidden investment | Brynjolfsson et al. |
+| 40 | [Who Gets to Decide?](modules/07-leading-change/days/day-40-who-gets-to-decide.md) | An operating model is mainly a set of decision rights | NIST |
+| 41 | [From Doing to Multiplying](modules/07-leading-change/days/day-41-from-doing-to-multiplying.md) | Scale comes from allocating budget and people, not personal effort | Grove |
+| 42 | [Leading Leaders](modules/07-leading-change/days/day-42-leading-leaders.md) | Managing managers means setting context and standards, not solving their problems | Fournier |
+| 43 | [The CFO Says No](modules/07-leading-change/days/day-43-the-cfo-says-no.md) | An objection usually points to an unresolved risk or trade-off | Berman & Knight |
+| 44 | [Asking for the Mandate](modules/07-leading-change/days/day-44-asking-for-the-mandate.md) | Authority grows when you trade a clear result for clear decision rights | Rumelt |
+| 45 | [Capstone: Set the Direction](modules/07-leading-change/days/day-45-capstone-set-the-direction.md) | A direction is real when leadership can fund it, challenge it and measure it | All |
 
 ## The Course Shelf
 
@@ -100,6 +100,8 @@ The five to own. The full annotated list is in [bibliography.md](bibliography.md
 
 Choose one real AI opportunity in your organisation. Build the case for it, or against it: customer evidence, a financial model with a value range, pricing or funding logic, a governance plan, kill criteria and a 90-day plan, summarised in a one-page decision memo. **"Done" means you have presented it to a real decision-maker and received a yes, a no, or a specific condition.** Polite interest doesn't count.
 
+Start with [Day 45](modules/07-leading-change/days/day-45-capstone-set-the-direction.md). After finishing, use the [recall sheet](recall-sheet.md) on Days 50 and 58.
+
 ## Glossary
 
 See [glossary.md](glossary.md).
@@ -108,6 +110,6 @@ See [glossary.md](glossary.md).
 
 - **Depth level:** L2 (Builder)
 - **Estimated total time:** about 45 hours, plus interviews and capstone preparation
-- **Status:** Days 1–25 written; Days 26–45 planned
+- **Status:** all 45 days written
 - **Last updated:** 23 December 2026
 - **Feedback:** note the day number and what was unclear, too easy or too slow, and raise it at the next five-page checkpoint

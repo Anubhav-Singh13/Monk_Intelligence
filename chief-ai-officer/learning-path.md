@@ -12,7 +12,7 @@ The approved 45-day path. Titles and ideas are in the [README](README.md); this 
 
 ## Callback rule
 
-Each idea returns roughly 5 and 14 days after it is introduced. Where that lands on a drill or rest day, the drill or review does the job. Ideas from Day 32 onward can't get the full 14-day gap inside the course, so a short recall sheet is planned for Days 50 and 58.
+Each idea returns roughly 5 and 14 days after it is introduced. Where that lands on a drill or rest day, the drill or review does the job. Ideas from Day 32 onward can't get the full 14-day gap inside the course, so a short [recall sheet](recall-sheet.md) brings them back on Days 50 and 58.
 
 ## The path
 
@@ -48,28 +48,28 @@ Each idea returns roughly 5 and 14 days after it is introduced. Where that lands
 | 24 | [From Pilot to Renewal](modules/04-product-and-pricing/days/day-24-from-pilot-to-renewal.md) | Covers how the product is sold, proven and kept | 9, 22, 23 | 19, 10 |
 | | **Module 5: Strategy** | | | |
 | 25 | [Diagnosis Before Ambition](modules/05-strategy/days/day-25-diagnosis-before-ambition.md) | Formalises Day 4 | 4, 19 | 20, 11 |
-| 26 | Swapping the Motor or Redesigning the Factory | Moves beyond AI features | 3, 25 | 21, 12 |
-| 27 | Is Your Data Really a Moat? | Tests a common claim | 25, 26 | 22, 13 |
-| 28 | Build, Buy or Partner | Uses your architecture strength | 11, 27 | 23, 14 |
-| 29 | A Portfolio With Exits | Handles several uncertain bets | 15, 25 | 24, 15 |
-| 30 | The One-Page Decision | Assembles the case | 5, 16, 29 | 25, 16 |
-| 31 | Drill II: Evidence to Decision | Tests the full bottleneck | 16, 23, 30 | 26, 17, 30 |
-| 32 | Rest & Synthesize II | Consolidates before governance | 19–31 | 27, and all of 19–30 |
+| 26 | [Swapping the Motor or Redesigning the Factory](modules/05-strategy/days/day-26-motor-or-factory.md) | Moves beyond AI features | 3, 25 | 21, 12 |
+| 27 | [Is Your Data Really a Moat?](modules/05-strategy/days/day-27-is-your-data-a-moat.md) | Tests a common claim | 25, 26 | 22, 13 |
+| 28 | [Build, Buy or Partner](modules/05-strategy/days/day-28-build-buy-or-partner.md) | Uses your architecture strength | 11, 27 | 23, 14 |
+| 29 | [A Portfolio With Exits](modules/05-strategy/days/day-29-portfolio-with-exits.md) | Handles several uncertain bets | 15, 25 | 24, 15 |
+| 30 | [The One-Page Decision](modules/05-strategy/days/day-30-one-page-decision.md) | Assembles the case | 5, 16, 29 | 25, 16 |
+| 31 | [Drill II: Evidence to Decision](modules/05-strategy/days/day-31-drill-evidence-to-decision.md) | Tests the full bottleneck | 16, 23, 30 | 26, 17, 30 |
+| 32 | [Rest & Synthesize II](modules/05-strategy/days/day-32-rest-and-synthesize-2.md) | Consolidates before governance | 19–31 | 27, and all of 19–30 |
 | | **Module 6: Governance** | | | |
-| 33 | Risk Lives in the Use Case | Introduces regulation | 8 | 28, 19 |
-| 34 | Governance as a Control Loop | Builds an operating method | 20, 33 | 29, 20 |
-| 35 | Fair to Whom, Explained to Whom? | Handles contested judgements | 21, 34 | 30, 21 |
-| 36 | How Much Rope for the Agent? | Applies governance to agents | 21, 34 | 22 |
-| 37 | Trusting What You Don't Control | Covers lock-in and prompt injection | 28, 36 | 23 |
-| 38 | When It Goes Wrong at 4pm on Friday | Completes governance | 34, 37 | 33, 24 |
+| 33 | [Risk Lives in the Use Case](modules/06-governance/days/day-33-risk-lives-in-the-use-case.md) | Introduces regulation | 8 | 28, 19 |
+| 34 | [Governance as a Control Loop](modules/06-governance/days/day-34-governance-as-a-control-loop.md) | Builds an operating method | 20, 33 | 29, 20 |
+| 35 | [Fair to Whom, Explained to Whom?](modules/06-governance/days/day-35-fair-to-whom.md) | Handles contested judgements | 21, 34 | 30, 21 |
+| 36 | [How Much Rope for the Agent?](modules/06-governance/days/day-36-how-much-rope.md) | Applies governance to agents | 21, 34 | 22 |
+| 37 | [Trusting What You Don't Control](modules/06-governance/days/day-37-trusting-what-you-dont-control.md) | Covers lock-in and prompt injection | 28, 36 | 23 |
+| 38 | [When It Goes Wrong at 4pm on Friday](modules/06-governance/days/day-38-when-it-goes-wrong.md) | Completes governance | 34, 37 | 33, 24 |
 | | **Module 7: Leading change** | | | |
-| 39 | Why It Gets Worse Before Anyone Uses It | Sets realistic expectations for adoption | 10, 21, 26 | 34, 25 |
-| 40 | Who Gets to Decide? | Defines who owns AI | 34, 39 | 35, 26 |
-| 41 | From Doing to Multiplying | Moves you from contributor to allocator | 40 | 36, 27 |
-| 42 | Leading Leaders | Adds hiring, delegation and managing managers | 41 | 37, 28 |
-| 43 | The CFO Says No | Practises influence | 12, 30 | 38, 29, 40 |
-| 44 | Asking for the Mandate | Applies it to your own role | 40–43 | 39, 30, 41, 42 |
-| 45 | Capstone: Set the Direction | Uses everything | 1–44 | 33–44, and the full arc |
+| 39 | [Why It Gets Worse Before Anyone Uses It](modules/07-leading-change/days/day-39-worse-before-better.md) | Sets realistic expectations for adoption | 10, 21, 26 | 34, 25 |
+| 40 | [Who Gets to Decide?](modules/07-leading-change/days/day-40-who-gets-to-decide.md) | Defines who owns AI | 34, 39 | 35, 26 |
+| 41 | [From Doing to Multiplying](modules/07-leading-change/days/day-41-from-doing-to-multiplying.md) | Moves you from contributor to allocator | 40 | 36, 27 |
+| 42 | [Leading Leaders](modules/07-leading-change/days/day-42-leading-leaders.md) | Adds hiring, delegation and managing managers | 41 | 37, 28 |
+| 43 | [The CFO Says No](modules/07-leading-change/days/day-43-the-cfo-says-no.md) | Practises influence | 12, 30 | 38, 29, 40 |
+| 44 | [Asking for the Mandate](modules/07-leading-change/days/day-44-asking-for-the-mandate.md) | Applies it to your own role | 40–43 | 39, 30, 41, 42 |
+| 45 | [Capstone: Set the Direction](modules/07-leading-change/days/day-45-capstone-set-the-direction.md) | Uses everything | 1–44 | 33–44, and the full arc |
 
 ---
 
